@@ -1,0 +1,9 @@
+work/
+output/
+venv/
+*.nii
+*.nii.gz
+*.dcm
+__pycache__/
+*.pyc
+*.blend1
