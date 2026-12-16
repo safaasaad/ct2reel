@@ -30,7 +30,7 @@
 ## 🚀 التنصيب السريع (ويندوز)
 
 ```bat
-git clone https://github.com/YOUR_GITHUB/ct2reel.git
+git clone https://github.com/safaasaad/ct2reel.git
 cd ct2reel
 setup.bat
 ```
